@@ -1,0 +1,14 @@
+name: TCT
+tax_numer: 1-1234
+contacts:
+- bézé@ttc.hu
+- pati@ttc.hu
+- csucsu@tct.hu
+sap:
+  id: lirili-larila
+servers:
+  - location: "Budafok"
+    capacity: "16GB"
+  - location: "Törökbálesz"
+    capacity: "32GB"
+next_end_of_contract: 2025-12-10
